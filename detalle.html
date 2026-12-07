@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cerámica básica · AulaViva</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="AulaViva - Inicio">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>AulaViva</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">Inicio</a></li>
+          <li><a href="./detalle.html" class="nav-link active" aria-current="page">Talleres</a></li>
+          <li><a href="./registro.html" class="nav-link nav-cta">Inscribirme</a></li>
+        </ul>
+      </nav>
+
+      <details class="nav-mobile">
+        <summary class="nav-toggle" aria-label="Abrir menú de navegación">
+          <span>Menú</span>
+          <span class="hamburger-icon" aria-hidden="true">☰</span>
+        </summary>
+        <nav class="nav-mobile-panel" aria-label="Navegación móvil">
+          <ul class="nav-mobile-list">
+            <li><a href="./index.html" class="nav-link">Inicio</a></li>
+            <li><a href="./detalle.html" class="nav-link active" aria-current="page">Talleres</a></li>
+            <li><a href="./registro.html" class="nav-link nav-cta">Inscribirme</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <nav class="breadcrumb-bar" aria-label="Ruta de navegación">
+        <a href="./index.html" class="back-link">← Volver al inicio</a>
+      </nav>
+
+      <section class="detail-card" aria-labelledby="workshop-title">
+        <div class="detail-grid">
+          <!-- Columna izquierda: Imagen del taller -->
+          <div class="detail-media">
+            <img
+              src="./img/ceramica.jpg"
+              alt="Taller de cerámica básica"
+              class="detail-img"
+            />
+          </div>
+
+          <!-- Columna derecha: Información clave y acción -->
+          <div class="detail-content">
+            <div class="detail-badges">
+              <span class="badge badge-teal">Principiantes</span>
+              <span class="badge badge-neutral">Cupos limitados</span>
+            </div>
+
+            <h1 id="workshop-title" class="detail-title">Cerámica básica</h1>
+
+            <dl class="specs-list">
+              <div class="spec-item">
+                <dt class="spec-label">Horario</dt>
+                <dd class="spec-value">Sábados, 10:00 a. m.</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">Modalidad</dt>
+                <dd class="spec-value">Presencial</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label">Duración</dt>
+                <dd class="spec-value">2 horas</dd>
+              </div>
+            </dl>
+
+            <p class="detail-description">
+              Aprende desde cero las técnicas esenciales de pellizco, rollos y placas para crear tus propias piezas utilitarias. Incluye arcilla, herramientas de taller y primera quema de esmaltado.
+            </p>
+
+            <div class="detail-actions">
+              <a href="./registro.html" class="btn btn-primary btn-large">Inscribirme ahora</a>
+              <a href="./index.html#talleres" class="btn btn-secondary">Explorar otros talleres</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>AulaViva</strong> · Proyecto de Interacción Humano-Computadora
+      </div>
+      <div class="footer-contact">
+        <span>Tel: +51 987 654 321</span>
+        <span class="separator" aria-hidden="true">·</span>
+        <span>Correo: contacto@aulaviva.edu.pe</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
